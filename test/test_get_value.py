@@ -2,7 +2,7 @@ from typing import Any
 
 import pytest
 
-from json_lib import get_value
+from deep_dive_json import get_value
 
 
 @pytest.fixture(scope="module")
